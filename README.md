@@ -36,7 +36,7 @@ is made up.
 ## What you need
 
 - **macOS or Linux** with `git`.
-- **Node.js** 20.19+ or 22.12+.
+- **Node.js 24** (the current LTS).
 - **Two Javas**: **Java 21** for Choreo IAM, and **Java 25** for Ballerina. Keep Java 25 as your default (`java -version`)
   and start IS with Java 21, as in step 1. On a Mac, `/usr/libexec/java_home -V` lists the ones you have.
 - **Choreo IAM 7.3** (the Identity Server 7.3 ZIP from choreolabs.com), unzipped in a new folder.
