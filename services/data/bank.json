@@ -1,0 +1,471 @@
+{
+  "customers": [
+    {
+      "id": "C-1001",
+      "name": "Emily Carter",
+      "segment": "Preferred",
+      "creditScore": 712,
+      "monthlyIncome": 5200,
+      "monthlyDebtPayments": 700,
+      "accounts": [
+        {
+          "id": "ACC-4821",
+          "type": "checking",
+          "number": "000123454821",
+          "currency": "USD",
+          "balance": 3800
+        },
+        {
+          "id": "CC-9910",
+          "type": "credit_card",
+          "number": "4111110000009910",
+          "currency": "USD",
+          "creditLimit": 7000,
+          "balance": 4800
+        }
+      ],
+      "risk": {
+        "customerSinceMonths": 84,
+        "onTimePayments12m": 12,
+        "latePayments12m": 0,
+        "averageBalance": 3600,
+        "incomeOnFile": 5200,
+        "incomeVerified": true,
+        "products": [
+          "checking account",
+          "credit card"
+        ]
+      }
+    },
+    {
+      "id": "C-1002",
+      "name": "Michael Brooks",
+      "segment": "Classic",
+      "creditScore": 641,
+      "monthlyIncome": 3100,
+      "monthlyDebtPayments": 1050,
+      "accounts": [
+        {
+          "id": "ACC-3307",
+          "type": "checking",
+          "number": "000123453307",
+          "currency": "USD",
+          "balance": 600
+        }
+      ],
+      "risk": {
+        "customerSinceMonths": 30,
+        "onTimePayments12m": 10,
+        "latePayments12m": 2,
+        "averageBalance": 480,
+        "incomeOnFile": 3100,
+        "incomeVerified": false,
+        "products": [
+          "checking account"
+        ]
+      }
+    },
+    {
+      "id": "C-1003",
+      "name": "Sophia Bennett",
+      "segment": "New",
+      "creditScore": 690,
+      "monthlyIncome": 4400,
+      "monthlyDebtPayments": 400,
+      "accounts": [
+        {
+          "id": "ACC-6150",
+          "type": "checking",
+          "number": "000123456150",
+          "currency": "USD",
+          "balance": 1750
+        }
+      ],
+      "risk": {
+        "customerSinceMonths": 3,
+        "onTimePayments12m": 3,
+        "latePayments12m": 0,
+        "averageBalance": 1640,
+        "incomeOnFile": 4400,
+        "incomeVerified": true,
+        "products": [
+          "checking account"
+        ]
+      }
+    },
+    {
+      "id": "C-1004",
+      "name": "James Turner",
+      "segment": "Classic",
+      "creditScore": 668,
+      "monthlyIncome": 3500,
+      "monthlyDebtPayments": 450,
+      "accounts": [
+        {
+          "id": "ACC-7702",
+          "type": "checking",
+          "number": "000123457702",
+          "currency": "USD",
+          "balance": 2650
+        },
+        {
+          "id": "CC-3318",
+          "type": "credit_card",
+          "number": "4111110000003318",
+          "currency": "USD",
+          "creditLimit": 4500,
+          "balance": 1100
+        }
+      ],
+      "risk": {
+        "customerSinceMonths": 48,
+        "onTimePayments12m": 12,
+        "latePayments12m": 0,
+        "averageBalance": 2380,
+        "incomeOnFile": 3500,
+        "incomeVerified": false,
+        "products": [
+          "checking account",
+          "credit card"
+        ]
+      }
+    },
+    {
+      "id": "C-1005",
+      "name": "Olivia Reed",
+      "segment": "Preferred",
+      "creditScore": 755,
+      "monthlyIncome": 7800,
+      "monthlyDebtPayments": 900,
+      "accounts": [
+        {
+          "id": "ACC-5544",
+          "type": "checking",
+          "number": "000123455544",
+          "currency": "USD",
+          "balance": 9200
+        },
+        {
+          "id": "CC-2207",
+          "type": "credit_card",
+          "number": "4111110000002207",
+          "currency": "USD",
+          "creditLimit": 12000,
+          "balance": 2600
+        }
+      ],
+      "risk": {
+        "customerSinceMonths": 120,
+        "onTimePayments12m": 12,
+        "latePayments12m": 0,
+        "averageBalance": 8700,
+        "incomeOnFile": 7800,
+        "incomeVerified": true,
+        "products": [
+          "checking account",
+          "credit card"
+        ]
+      }
+    },
+    {
+      "id": "C-1006",
+      "name": "Daniel Kim",
+      "segment": "New",
+      "creditScore": 610,
+      "monthlyIncome": 2600,
+      "monthlyDebtPayments": 950,
+      "accounts": [
+        {
+          "id": "ACC-8813",
+          "type": "checking",
+          "number": "000123458813",
+          "currency": "USD",
+          "balance": 300
+        }
+      ],
+      "risk": {
+        "customerSinceMonths": 2,
+        "onTimePayments12m": 2,
+        "latePayments12m": 0,
+        "averageBalance": 280,
+        "incomeOnFile": 2600,
+        "incomeVerified": false,
+        "products": [
+          "checking account"
+        ]
+      }
+    },
+    {
+      "id": "C-1007",
+      "name": "Ava Mitchell",
+      "segment": "Classic",
+      "creditScore": 702,
+      "monthlyIncome": 4000,
+      "monthlyDebtPayments": 600,
+      "accounts": [
+        {
+          "id": "ACC-1936",
+          "type": "checking",
+          "number": "000123451936",
+          "currency": "USD",
+          "balance": 2100
+        },
+        {
+          "id": "CC-6604",
+          "type": "credit_card",
+          "number": "4111110000006604",
+          "currency": "USD",
+          "creditLimit": 5000,
+          "balance": 1900
+        }
+      ],
+      "risk": {
+        "customerSinceMonths": 60,
+        "onTimePayments12m": 11,
+        "latePayments12m": 1,
+        "averageBalance": 1950,
+        "incomeOnFile": 4000,
+        "incomeVerified": true,
+        "products": [
+          "checking account",
+          "credit card"
+        ]
+      }
+    },
+    {
+      "id": "C-1008",
+      "name": "Ethan Collins",
+      "segment": "Preferred",
+      "creditScore": 730,
+      "monthlyIncome": 6100,
+      "monthlyDebtPayments": 1400,
+      "accounts": [
+        {
+          "id": "ACC-4470",
+          "type": "checking",
+          "number": "000123454470",
+          "currency": "USD",
+          "balance": 5400
+        }
+      ],
+      "risk": {
+        "customerSinceMonths": 96,
+        "onTimePayments12m": 12,
+        "latePayments12m": 0,
+        "averageBalance": 5100,
+        "incomeOnFile": 6100,
+        "incomeVerified": true,
+        "products": [
+          "checking account"
+        ]
+      }
+    }
+  ],
+  "financingRules": {
+    "minCreditScore": 650,
+    "maxDebtToIncome": 0.4,
+    "options": [
+      {
+        "months": 3,
+        "apr": 0,
+        "minScore": 650,
+        "label": "3 months, 0% APR"
+      },
+      {
+        "months": 6,
+        "apr": 0,
+        "minScore": 700,
+        "label": "6 months, 0% APR"
+      },
+      {
+        "months": 12,
+        "apr": 0.24,
+        "minScore": 650,
+        "label": "12 months, 24% APR"
+      }
+    ]
+  },
+  "installmentPlans": [],
+  "incomeChecks": [
+    {
+      "customerId": "C-1001",
+      "verifiedMonthlyIncome": 5200,
+      "source": "Payroll (W-2)",
+      "employerMonths": 61
+    },
+    {
+      "customerId": "C-1002",
+      "verifiedMonthlyIncome": 2700,
+      "source": "Payroll (W-2)",
+      "employerMonths": 7
+    },
+    {
+      "customerId": "C-1003",
+      "verifiedMonthlyIncome": 4400,
+      "source": "Payroll (W-2)",
+      "employerMonths": 26
+    },
+    {
+      "customerId": "C-1004",
+      "verifiedMonthlyIncome": 3650,
+      "source": "Tax return (Form 1040)",
+      "employerMonths": 0
+    },
+    {
+      "customerId": "C-1005",
+      "verifiedMonthlyIncome": 7800,
+      "source": "Payroll (W-2)",
+      "employerMonths": 88
+    },
+    {
+      "customerId": "C-1006",
+      "verifiedMonthlyIncome": 2200,
+      "source": "Payroll (W-2)",
+      "employerMonths": 4
+    },
+    {
+      "customerId": "C-1007",
+      "verifiedMonthlyIncome": 4000,
+      "source": "Payroll (W-2)",
+      "employerMonths": 37
+    },
+    {
+      "customerId": "C-1008",
+      "verifiedMonthlyIncome": 6100,
+      "source": "Tax return (Form 1040)",
+      "employerMonths": 0
+    }
+  ],
+  "bureauReports": [
+    {
+      "customerId": "C-1001",
+      "score": 745,
+      "openCredits": 3,
+      "delinquencies90d": 0,
+      "inquiries6m": 1,
+      "worstStatus": "Current"
+    },
+    {
+      "customerId": "C-1002",
+      "score": 598,
+      "openCredits": 5,
+      "delinquencies90d": 1,
+      "inquiries6m": 6,
+      "worstStatus": "90 days past due"
+    },
+    {
+      "customerId": "C-1003",
+      "score": 731,
+      "openCredits": 2,
+      "delinquencies90d": 0,
+      "inquiries6m": 2,
+      "worstStatus": "Current"
+    },
+    {
+      "customerId": "C-1004",
+      "score": 702,
+      "openCredits": 2,
+      "delinquencies90d": 0,
+      "inquiries6m": 1,
+      "worstStatus": "Current"
+    },
+    {
+      "customerId": "C-1005",
+      "score": 781,
+      "openCredits": 4,
+      "delinquencies90d": 0,
+      "inquiries6m": 0,
+      "worstStatus": "Current"
+    },
+    {
+      "customerId": "C-1006",
+      "score": 590,
+      "openCredits": 3,
+      "delinquencies90d": 0,
+      "inquiries6m": 7,
+      "worstStatus": "30 days past due"
+    },
+    {
+      "customerId": "C-1007",
+      "score": 688,
+      "openCredits": 3,
+      "delinquencies90d": 0,
+      "inquiries6m": 2,
+      "worstStatus": "Current"
+    },
+    {
+      "customerId": "C-1008",
+      "score": 760,
+      "openCredits": 3,
+      "delinquencies90d": 0,
+      "inquiries6m": 1,
+      "worstStatus": "Current"
+    }
+  ],
+  "kybRecords": [
+    {
+      "taxId": "36-4182051",
+      "legalName": "Central Distribution Co.",
+      "taxIdStatus": "active",
+      "yearsOperating": 17,
+      "sanctionsHit": false,
+      "bankAccountHolderMatches": true,
+      "beneficialOwnersDeclared": true
+    },
+    {
+      "taxId": "22-3817640",
+      "legalName": "Atlantic Electronics Supply LLC",
+      "taxIdStatus": "active",
+      "yearsOperating": 9,
+      "sanctionsHit": false,
+      "bankAccountHolderMatches": true,
+      "beneficialOwnersDeclared": true
+    },
+    {
+      "taxId": "88-1049372",
+      "legalName": "Pacific Rapid Imports LLC",
+      "taxIdStatus": "active",
+      "yearsOperating": 1,
+      "sanctionsHit": true,
+      "sanctionsList": "OFAC SDN list",
+      "bankAccountHolderMatches": false,
+      "beneficialOwnersDeclared": false
+    },
+    {
+      "taxId": "41-2290318",
+      "legalName": "Midwest Tech Wholesale Inc.",
+      "taxIdStatus": "active",
+      "yearsOperating": 14,
+      "sanctionsHit": false,
+      "bankAccountHolderMatches": true,
+      "beneficialOwnersDeclared": true
+    },
+    {
+      "taxId": "72-5503118",
+      "legalName": "Gulf Coast Gadgets LLC",
+      "taxIdStatus": "revoked",
+      "yearsOperating": 3,
+      "sanctionsHit": false,
+      "bankAccountHolderMatches": true,
+      "beneficialOwnersDeclared": true
+    },
+    {
+      "taxId": "74-3361902",
+      "legalName": "Lone Star Devices Inc.",
+      "taxIdStatus": "active",
+      "yearsOperating": 1,
+      "sanctionsHit": false,
+      "bankAccountHolderMatches": false,
+      "beneficialOwnersDeclared": true
+    },
+    {
+      "taxId": "14-2875519",
+      "legalName": "Hudson Valley Electronics Corp.",
+      "taxIdStatus": "active",
+      "yearsOperating": 22,
+      "sanctionsHit": false,
+      "bankAccountHolderMatches": true,
+      "beneficialOwnersDeclared": true
+    }
+  ]
+}

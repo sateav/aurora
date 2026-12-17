@@ -1,0 +1,45 @@
+{
+  "locations": [
+    { "id": "WH-DAL", "name": "Dallas warehouse", "city": "Dallas", "type": "warehouse" },
+    { "id": "WH-CHI", "name": "Chicago warehouse", "city": "Chicago", "type": "warehouse" },
+    { "id": "WH-NWK", "name": "Newark warehouse", "city": "Newark", "type": "warehouse" },
+    { "id": "ST-AUS", "name": "Austin store", "city": "Austin", "type": "store" }
+  ],
+  "leadTimeDays": {
+    "Dallas": { "WH-DAL": 1, "ST-AUS": 1, "WH-CHI": 2, "WH-NWK": 3 },
+    "Chicago": { "WH-CHI": 1, "WH-DAL": 2, "ST-AUS": 2, "WH-NWK": 2 },
+    "Newark": { "WH-NWK": 1, "WH-CHI": 2, "WH-DAL": 3, "ST-AUS": 3 },
+    "Austin": { "ST-AUS": 1, "WH-DAL": 1, "WH-CHI": 2, "WH-NWK": 3 }
+  },
+  "products": [
+    { "sku": "LAP-14", "name": "Aurora Book 14 laptop", "price": 1299, "sold30d": 21 },
+    { "sku": "TV-55", "name": "Aurora Vision 55\" 4K TV", "price": 899, "sold30d": 6 },
+    { "sku": "PHN-X", "name": "Aurora Phone X", "price": 799, "sold30d": 14 },
+    { "sku": "TAB-11", "name": "Aurora Tab 11 tablet", "price": 449, "sold30d": 9 },
+    { "sku": "WCH-2", "name": "Aurora Watch 2", "price": 249, "sold30d": 12 },
+    {
+      "sku": "HDP-NC",
+      "name": "Aurora noise-cancelling headphones",
+      "price": 199,
+      "sold30d": 2,
+      "replacedBy": { "sku": "HDP-NC2", "name": "Aurora noise-cancelling headphones 2", "arrivesInDays": 21 }
+    }
+  ],
+  "inventory": {
+    "LAP-14": { "WH-DAL": 0, "WH-CHI": 7, "WH-NWK": 2, "ST-AUS": 1 },
+    "TV-55": { "WH-DAL": 12, "WH-CHI": 4, "WH-NWK": 0, "ST-AUS": 3 },
+    "PHN-X": { "WH-DAL": 25, "WH-CHI": 18, "WH-NWK": 9, "ST-AUS": 6 },
+    "TAB-11": { "WH-DAL": 14, "WH-CHI": 11, "WH-NWK": 8, "ST-AUS": 5 },
+    "WCH-2": { "WH-DAL": 20, "WH-CHI": 16, "WH-NWK": 12, "ST-AUS": 7 },
+    "HDP-NC": { "WH-DAL": 4, "WH-CHI": 0, "WH-NWK": 3, "ST-AUS": 10 }
+  },
+  "suppliers": [
+    {"id": "SUP-CENTRAL", "name": "Central Distribution Co.", "taxId": "36-4182051", "relationship": "current", "since": "2019", "offers": [{"sku": "LAP-14", "unitCost": 780, "available": 0, "leadTimeDays": 42, "note": "Out of stock: restocks in 6 weeks"}, {"sku": "TV-55", "unitCost": 540, "available": 0, "leadTimeDays": 21, "note": "Stuck at the port: 3 weeks"}, {"sku": "PHN-X", "unitCost": 480, "available": 60, "leadTimeDays": 3}, {"sku": "HDP-NC", "unitCost": 115, "available": 15, "leadTimeDays": 3}]},
+    {"id": "SUP-ATLANTIC", "name": "Atlantic Electronics Supply", "taxId": "22-3817640", "relationship": "current", "since": "2021", "offers": [{"sku": "TAB-11", "unitCost": 270, "available": 0, "leadTimeDays": 30, "note": "Out of stock until next month"}, {"sku": "WCH-2", "unitCost": 150, "available": 50, "leadTimeDays": 4}]},
+    {"id": "SUP-PACIFIC", "name": "Pacific Rapid Imports LLC", "taxId": "88-1049372", "relationship": "new", "offers": [{"sku": "LAP-14", "unitCost": 690, "available": 30, "leadTimeDays": 2}, {"sku": "TV-55", "unitCost": 460, "available": 25, "leadTimeDays": 2}]},
+    {"id": "SUP-MIDWEST", "name": "Midwest Tech Wholesale Inc.", "taxId": "41-2290318", "relationship": "new", "offers": [{"sku": "LAP-14", "unitCost": 770, "available": 40, "leadTimeDays": 3}, {"sku": "PHN-X", "unitCost": 495, "available": 25, "leadTimeDays": 3}]},
+    {"id": "SUP-GULF", "name": "Gulf Coast Gadgets LLC", "taxId": "72-5503118", "relationship": "new", "offers": [{"sku": "TAB-11", "unitCost": 240, "available": 30, "leadTimeDays": 2}]},
+    {"id": "SUP-LONESTAR", "name": "Lone Star Devices Inc.", "taxId": "74-3361902", "relationship": "new", "offers": [{"sku": "TAB-11", "unitCost": 258, "available": 50, "leadTimeDays": 3}]},
+    {"id": "SUP-HUDSON", "name": "Hudson Valley Electronics Corp.", "taxId": "14-2875519", "relationship": "new", "offers": [{"sku": "TV-55", "unitCost": 525, "available": 20, "leadTimeDays": 3}]}
+  ]
+}

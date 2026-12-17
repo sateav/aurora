@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+.DS_Store
+*.log
+# ...except the test fixtures: a real IS audit log (IDs replaced) the tests read
+!services/test/fixtures/*.log
+# Certificates: fetched per machine, kept in certs/
+certs/
+*.pem
+*.crt
+# Ballerina: secrets and build output
+Config.toml
+target/
+
+# IS lab: local settings and run reports
+scripts/is-lab/lab.env
+scripts/is-lab/reports/
+
+# TypeScript build info
+*.tsbuildinfo

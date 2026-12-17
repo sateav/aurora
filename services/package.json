@@ -1,0 +1,15 @@
+{
+  "name": "aurora-services",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Grupo Aurora's demo services",
+  "type": "module",
+  "scripts": {
+    "start": "node src/include/server.js",
+    "reset": "node scripts/reset-demo.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

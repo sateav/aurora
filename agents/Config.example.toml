@@ -1,0 +1,29 @@
+# Copy to Config.toml
+
+[grupo_aurora.agents.common]
+port = 9010
+agentAuthBaseUrl = "https://localhost:9443/t/carbon.super"
+isServerCertPath = "../certs/is-cert.pem"
+modelProvider = "openai"   # or "anthropic"
+apiKey = "<OpenAI or Anthropic API key>"
+modelName = "gpt-5.4"   # for Anthropic, e.g. "claude-sonnet-5-5"
+
+[grupo_aurora.agents.inventory]
+apiBaseUrl = "http://127.0.0.1:9001/inventory-ops"
+agentClientId = "<inventory agent app client ID>"
+agentRedirectUri = "http://localhost:9003/agent/callback"
+agentResource = "https://aurora-inventory-api"
+agentScopes = "reconcile_inventory create_purchase_orders request_supplier_kyb"
+agentId = "<inventory agent ID>"
+agentSecret = "<inventory agent secret>"
+reuseAgentToken = false
+
+[grupo_aurora.agents.risk]
+apiBaseUrl = "http://127.0.0.1:9001/risk-ops"
+agentClientId = "<risk agent app client ID>"
+agentRedirectUri = "http://localhost:9011/agent/callback"
+agentResource = "https://aurora-risk-api"
+agentScopes = "get_customer_history verify_income query_credit_bureau verify_supplier"
+agentId = "<risk agent ID>"
+agentSecret = "<risk agent secret>"
+reuseAgentToken = false

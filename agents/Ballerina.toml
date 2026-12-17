@@ -1,0 +1,8 @@
+[package]
+org = "grupo_aurora"
+name = "agents"
+version = "0.2.0"
+distribution = "2201.14.1"
+
+[build-options]
+observabilityIncluded = true
